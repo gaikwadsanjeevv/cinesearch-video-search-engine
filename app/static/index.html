@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CineSearch — Video discovery</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><strong>Cine<span>Search</span></strong><a href="/docs">API docs ↗</a></header><main>
+<section class="hero"><p class="eyebrow">VIDEO DISCOVERY</p><h1>Find your next watch.</h1><p>Search a demo catalog by title, genre or story. Ranked with BM25.</p>
+<form id="search"><label for="query">Search videos</label><div class="controls"><input id="query" placeholder="Try space, wildlife or midnight" list="suggestions" maxlength="200" autocomplete="off"><datalist id="suggestions"></datalist><select id="genre" aria-label="Genre"><option value="">All genres</option></select><button>Search</button></div></form><div class="quick"><button data-q="space">Space</button><button data-q="wildlife">Wildlife</button><button data-q="midnight">Midnight</button></div></section>
+<section><div class="heading"><h2>Results</h2><p id="status" role="status"></p></div><div id="results" class="grid"></div><button id="more" hidden>Load more</button></section>
+</main><footer>Fictional titles and descriptions · Portfolio search demo</footer><script src="/app.js" defer></script></body></html>
